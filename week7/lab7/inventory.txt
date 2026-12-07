@@ -1,0 +1,16 @@
+logged in as netops
+429 Too Many Requests - waiting 1s
+503 Service Unavailable - retrying in 1.18s
+429 Too Many Requests - waiting 1s
+503 Service Unavailable - retrying in 1.36s
+503 Service Unavailable - retrying in 2.34s
+429 Too Many Requests - waiting 1s
+503 Service Unavailable - retrying in 1.04s
+429 Too Many Requests - waiting 1s
+503 Service Unavailable - retrying in 1.28s
+503 Service Unavailable - retrying in 1.03s
+280 devices read (the API says 280), in 38 requests; saved devices.json
+  johor: 70
+  kl-hq: 70
+  penang: 70
+  pj-dc: 70

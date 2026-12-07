@@ -1,0 +1,93 @@
+{
+  "writes": 11,
+  "items": [
+    {
+      "seq": 6,
+      "time": "21:26:59",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 4: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 7,
+      "time": "21:27:00",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 5: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 8,
+      "time": "21:27:21",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 6: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 9,
+      "time": "21:27:22",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 7: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 10,
+      "time": "21:27:23",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 8: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 11,
+      "time": "21:27:31",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 9: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 12,
+      "time": "21:27:32",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 10: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 13,
+      "time": "21:27:33",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 11: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 14,
+      "time": "22:06:35",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 12: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 15,
+      "time": "22:06:45",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 13: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 16,
+      "time": "22:06:49",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 14: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    }
+  ]
+}

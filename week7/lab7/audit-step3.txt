@@ -1,0 +1,46 @@
+== With Idempotency-Key ==
+{
+  "writes": 5,
+  "items": [
+    {
+      "seq": 1,
+      "time": "21:00:29",
+      "method": "PUT",
+      "path": "/api/v1/vlans/30",
+      "status": 201,
+      "change": "created VLAN 30 guests"
+    },
+    {
+      "seq": 2,
+      "time": "21:02:57",
+      "method": "DELETE",
+      "path": "/api/v1/vlans/99",
+      "status": 204,
+      "change": "deleted VLAN 99"
+    },
+    {
+      "seq": 3,
+      "time": "21:05:19",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 1: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 4,
+      "time": "21:05:26",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 2: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    },
+    {
+      "seq": 5,
+      "time": "21:11:46",
+      "method": "POST",
+      "path": "/api/v1/acl/entries",
+      "status": 201,
+      "change": "added ACL entry 3: deny 10.80.30.0/24 \u2192 10.80.20.0/24 tcp/22"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+== 404 Not Found ==
+HTTP/1.1 404 Not Found
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:20:14 GMT
+Content-Type: application/json
+Content-Length: 35
+
+{
+  "error": "VLAN 77 not found"
+}
+== 405 Method Not Allowed ==
+HTTP/1.1 405 Method Not Allowed
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:21:34 GMT
+Content-Type: application/json
+Content-Length: 54
+Allow: GET, PUT, PATCH, DELETE
+
+{
+  "error": "POST is not allowed on a single VLAN"
+}
+== 400 Bad Request ==
+HTTP/1.1 400 Bad Request
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:29:02 GMT
+Content-Type: application/json
+Content-Length: 52
+
+{
+  "error": "the request body is not valid JSON"
+}
+== 422 Unprocessable Entity ==
+HTTP/1.1 422 Unprocessable Entity
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:35:31 GMT
+Content-Type: application/json
+Content-Length: 57
+
+{
+  "error": "id must be a VLAN number from 1 to 4094"
+}
+== 409 Conflict ==
+HTTP/1.1 409 Conflict
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:38:28 GMT
+Content-Type: application/json
+Content-Length: 63
+
+{
+  "error": "VLAN 10 already exists: use PUT to replace it"
+}
+== 403 Forbidden ==
+HTTP/1.1 403 Forbidden
+Server: labapi/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 20:52:12 GMT
+Content-Type: application/json
+Content-Length: 46
+
+{
+  "error": "viewer has a read-only token"
+}
+== 429 Too Many Requests ==
+401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 401 

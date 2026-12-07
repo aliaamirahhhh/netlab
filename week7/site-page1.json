@@ -1,0 +1,355 @@
+{
+  "items": [
+    {
+      "name": "sw-pj-dc-001",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.1",
+      "os_version": "17.8.3"
+    },
+    {
+      "name": "sw-pj-dc-002",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.2",
+      "os_version": "17.11.5"
+    },
+    {
+      "name": "sw-pj-dc-003",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.3",
+      "os_version": "17.6.3"
+    },
+    {
+      "name": "sw-pj-dc-004",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.4",
+      "os_version": "17.8.5"
+    },
+    {
+      "name": "sw-pj-dc-005",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.5",
+      "os_version": "17.6.3"
+    },
+    {
+      "name": "sw-pj-dc-006",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.6",
+      "os_version": "17.3.2"
+    },
+    {
+      "name": "sw-pj-dc-007",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.7",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-pj-dc-008",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.8",
+      "os_version": "17.7.5"
+    },
+    {
+      "name": "sw-pj-dc-009",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.9",
+      "os_version": "17.9.5"
+    },
+    {
+      "name": "sw-pj-dc-010",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.10",
+      "os_version": "17.4.3"
+    },
+    {
+      "name": "sw-pj-dc-011",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.11",
+      "os_version": "17.4.2"
+    },
+    {
+      "name": "sw-pj-dc-012",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.12",
+      "os_version": "17.4.2"
+    },
+    {
+      "name": "sw-pj-dc-013",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.13",
+      "os_version": "17.9.4"
+    },
+    {
+      "name": "sw-pj-dc-014",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.14",
+      "os_version": "17.10.2"
+    },
+    {
+      "name": "sw-pj-dc-015",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.15",
+      "os_version": "17.6.5"
+    },
+    {
+      "name": "sw-pj-dc-016",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.16",
+      "os_version": "17.7.2"
+    },
+    {
+      "name": "sw-pj-dc-017",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.17",
+      "os_version": "17.4.4"
+    },
+    {
+      "name": "sw-pj-dc-018",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.18",
+      "os_version": "17.4.4"
+    },
+    {
+      "name": "sw-pj-dc-019",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.19",
+      "os_version": "17.4.4"
+    },
+    {
+      "name": "sw-pj-dc-020",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.20",
+      "os_version": "17.11.1"
+    },
+    {
+      "name": "sw-pj-dc-021",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.21",
+      "os_version": "17.5.3"
+    },
+    {
+      "name": "sw-pj-dc-022",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.22",
+      "os_version": "17.6.5"
+    },
+    {
+      "name": "sw-pj-dc-023",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.23",
+      "os_version": "17.4.2"
+    },
+    {
+      "name": "sw-pj-dc-024",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.24",
+      "os_version": "17.5.3"
+    },
+    {
+      "name": "sw-pj-dc-025",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.25",
+      "os_version": "17.11.3"
+    },
+    {
+      "name": "sw-pj-dc-026",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.26",
+      "os_version": "17.5.2"
+    },
+    {
+      "name": "sw-pj-dc-027",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.27",
+      "os_version": "17.9.2"
+    },
+    {
+      "name": "sw-pj-dc-028",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.28",
+      "os_version": "17.4.1"
+    },
+    {
+      "name": "sw-pj-dc-029",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.29",
+      "os_version": "17.12.4"
+    },
+    {
+      "name": "sw-pj-dc-030",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.30",
+      "os_version": "17.9.2"
+    },
+    {
+      "name": "sw-pj-dc-031",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.31",
+      "os_version": "17.10.3"
+    },
+    {
+      "name": "sw-pj-dc-032",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.32",
+      "os_version": "17.7.5"
+    },
+    {
+      "name": "sw-pj-dc-033",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.33",
+      "os_version": "17.6.4"
+    },
+    {
+      "name": "sw-pj-dc-034",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.34",
+      "os_version": "17.5.2"
+    },
+    {
+      "name": "sw-pj-dc-035",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.35",
+      "os_version": "17.9.1"
+    },
+    {
+      "name": "sw-pj-dc-036",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.36",
+      "os_version": "17.7.5"
+    },
+    {
+      "name": "sw-pj-dc-037",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.37",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-pj-dc-038",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.38",
+      "os_version": "17.7.5"
+    },
+    {
+      "name": "sw-pj-dc-039",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.39",
+      "os_version": "17.9.3"
+    },
+    {
+      "name": "sw-pj-dc-040",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.40",
+      "os_version": "17.4.1"
+    },
+    {
+      "name": "sw-pj-dc-041",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.41",
+      "os_version": "17.6.4"
+    },
+    {
+      "name": "sw-pj-dc-042",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.42",
+      "os_version": "17.4.1"
+    },
+    {
+      "name": "sw-pj-dc-043",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.43",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-pj-dc-044",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.44",
+      "os_version": "17.6.1"
+    },
+    {
+      "name": "sw-pj-dc-045",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.45",
+      "os_version": "17.7.1"
+    },
+    {
+      "name": "sw-pj-dc-046",
+      "site": "pj-dc",
+      "model": "C9300-48P",
+      "mgmt_ip": "10.80.201.46",
+      "os_version": "17.12.1"
+    },
+    {
+      "name": "sw-pj-dc-047",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.47",
+      "os_version": "17.7.2"
+    },
+    {
+      "name": "sw-pj-dc-048",
+      "site": "pj-dc",
+      "model": "C9200L-24T",
+      "mgmt_ip": "10.80.201.48",
+      "os_version": "17.5.3"
+    },
+    {
+      "name": "sw-pj-dc-049",
+      "site": "pj-dc",
+      "model": "ISR4331",
+      "mgmt_ip": "10.80.201.49",
+      "os_version": "17.10.4"
+    },
+    {
+      "name": "sw-pj-dc-050",
+      "site": "pj-dc",
+      "model": "N9K-C93180YC",
+      "mgmt_ip": "10.80.201.50",
+      "os_version": "17.11.1"
+    }
+  ],
+  "next": "http://api:8000/api/v1/devices?limit=50&cursor=c3ctcGotZGMtMDUw&site=pj-dc"
+}
