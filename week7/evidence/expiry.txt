@@ -1,0 +1,88 @@
+=== Token Expiry Test: TTL=3, Rate=2 ===
+VLANs:
+{'id': 10, 'name': 'users'}
+{'id': 20, 'name': 'servers'}
+{'id': 30, 'name': 'guests'}
+{'id': 40, 'name': 'printers'}
+{'id': 50, 'name': 'management'}
+{'id': 60, 'name': 'iot'}
+
+ACLs:
+{'action': 'deny', 'src': '10.80.30.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 22, 'description': 'guests-no-ssh'}
+{'action': 'permit', 'src': '10.80.10.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 443, 'description': 'users-to-servers-https'}
+{'action': 'permit', 'src': '10.80.50.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 22, 'description': 'management-ssh'}
+{'action': 'deny', 'src': '10.80.30.0/24', 'dst': '10.80.10.0/24', 'protocol': 'udp', 'description': 'guests-blocked-from-users'}
+logged in as netops
+Token received: True
+
+=== Current VLANs ===
+{'items': [{'id': 1, 'name': 'default'}, {'id': 10, 'name': 'users'}, {'id': 20, 'name': 'servers'}, {'id': 99, 'name': 'old-guest'}], 'next': None}
+
+=== Current ACL Entries ===
+{'items': [], 'next': None}
+
+=== Desired VLANs by ID ===
+{10: 'users', 20: 'servers', 30: 'guests', 40: 'printers', 50: 'management', 60: 'iot'}
+
+=== Current VLANs by ID ===
+{1: 'default', 10: 'users', 20: 'servers', 99: 'old-guest'}
+
+=== VLAN Change Plan ===
+[KEEP] VLAN 10: users
+[KEEP] VLAN 20: servers
+[CREATE] VLAN 30: guests
+[CREATE] VLAN 40: printers
+[CREATE] VLAN 50: management
+[CREATE] VLAN 60: iot
+[KEEP] VLAN 1: default (protected)
+[DELETE] VLAN 99: old-guest
+
+=== ACL Change Plan ===
+[CREATE] ACL: guests-no-ssh
+[CREATE] ACL: users-to-servers-https
+[CREATE] ACL: management-ssh
+[CREATE] ACL: guests-blocked-from-users
+
+=== Complete Stored Plan ===
+{'action': 'create', 'resource': 'vlan', 'id': 30, 'name': 'guests'}
+{'action': 'create', 'resource': 'vlan', 'id': 40, 'name': 'printers'}
+{'action': 'create', 'resource': 'vlan', 'id': 50, 'name': 'management'}
+{'action': 'create', 'resource': 'vlan', 'id': 60, 'name': 'iot'}
+{'action': 'delete', 'resource': 'vlan', 'id': 99}
+{'action': 'create', 'resource': 'acl', 'data': {'action': 'deny', 'src': '10.80.30.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 22, 'description': 'guests-no-ssh'}}
+{'action': 'create', 'resource': 'acl', 'data': {'action': 'permit', 'src': '10.80.10.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 443, 'description': 'users-to-servers-https'}}
+{'action': 'create', 'resource': 'acl', 'data': {'action': 'permit', 'src': '10.80.50.0/24', 'dst': '10.80.20.0/24', 'protocol': 'tcp', 'port': 22, 'description': 'management-ssh'}}
+{'action': 'create', 'resource': 'acl', 'data': {'action': 'deny', 'src': '10.80.30.0/24', 'dst': '10.80.10.0/24', 'protocol': 'udp', 'description': 'guests-blocked-from-users'}}
+
+Total changes required: 9
+
+Proceeding to apply changes...
+
+=== Applying Changes ===
+Rate limited. Waiting 1.0s
+[CREATE] VLAN 30 - HTTP 201
+[CREATE] VLAN 40 - HTTP 201
+Rate limited. Waiting 1.0s
+[CREATE] VLAN 50 - HTTP 201
+[CREATE] VLAN 60 - HTTP 201
+Rate limited. Waiting 1.0s
+Token expired. Logging in again...
+logged in as netops
+[DELETE] VLAN 99 - HTTP 204
+[CREATE] ACL guests-no-ssh - HTTP 201
+Rate limited. Waiting 1.0s
+[CREATE] ACL users-to-servers-https - HTTP 201
+[CREATE] ACL management-ssh - HTTP 201
+Rate limited. Waiting 1.0s
+[CREATE] ACL guests-blocked-from-users - HTTP 201
+
+All planned changes applied.
+
+=== Verifying Configuration ===
+Rate limited. Waiting 1.0s
+Token expired. Logging in again...
+logged in as netops
+[PASS] VLAN configuration matches intent.
+[PASS] ACL configuration matches intent.
+
+Verification successful!
