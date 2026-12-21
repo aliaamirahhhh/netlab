@@ -1,3 +1,13 @@
+# LAB 2
+
+## 1. What's the difference between the network's data model and its serialisation? Use your YAML and JSON files as the example.
+
+## 2. Why was it better to catch the duplicate addresses in check() than with pingall? And what did IPv6 notice that IPv4 didn't?
+
+## 3. What does git diff give you that copying files into folders named topology-v2-final doesn't?
+
+
+
 # LAB 4
 
 ## 1. Why did the first firewall rule in Step 3 have no effect, and why does blocking h1 → h3 also break h3 → h1?
