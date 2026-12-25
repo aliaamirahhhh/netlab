@@ -25,3 +25,6 @@
 - A measured round-trip time is operational state because the system measures it rather than the administrator configuring it.
 
 - In YANG, it would be defined as a leaf with config false, making it read-only to configuration clients. Under NMDA, the measured value would be retrieved from the operational datastore (<escape><operational></escape>), which contains operational state together with the configuration currently in use.
+
+## AI-USE DECLARATION:
+ChatGPT was used to assist in understanding YANG concepts and lab requirements, developing and debugging code, generating test cases, interpreting validation results, and improving the clarity of written explanations. All tests were executed and verified by me.
