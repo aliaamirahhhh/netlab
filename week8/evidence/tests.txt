@@ -1,0 +1,14 @@
+ok    bad-acl-count.yaml                            Too few "acl" instances. (/wic2005-intent:intent/acl[description='users-to-servers-https']
+ok    bad-address-block.yaml                        Unsatisfied pattern - "10.81.30.0/24" does not conform to "10\.80\..*/(1[6-9]|2[0-9]|3[0-2
+ok    bad-duplicate-description.yaml                Duplicate instance of "acl". (/wic2005-intent:intent/acl[description='guests-no-ssh']) (li
+ok    bad-no-deny.yaml                              At least one deny ACL entry is required. (/wic2005-intent:intent)
+ok    bad-no-description.yaml                       List instance is missing its key "description". (/wic2005-intent:intent/acl) (line 37)
+ok    bad-no-permit.yaml                            At least one permit ACL entry is required. (/wic2005-intent:intent)
+ok    bad-no-port.yaml                              At least one ACL entry must have a port. (/wic2005-intent:intent)
+ok    bad-port-protocol.yaml                        When condition "../protocol = 'tcp' or ../protocol = 'udp'" not satisfied. (/wic2005-inten
+ok    bad-vlan-4095.yaml                            Unsatisfied range - value "4095" is out of the allowed range. (/wic2005-intent:intent/vlan
+ok    bad-vlan-count.yaml                           Too few "vlans" instances. (/wic2005-intent:intent/vlans[id='50'])
+ok    bad-vlan-duplicate.yaml                       Duplicate instance of "vlans". (/wic2005-intent:intent/vlans[id='10']) (line 64)
+ok    bad-vlan-name.yaml                            Unsatisfied pattern - "Guest WiFi" does not conform to "[a-zA-Z0-9_-]+". (/wic2005-intent:
+ok    good.yaml                                     
+All tests behaved as expected.
