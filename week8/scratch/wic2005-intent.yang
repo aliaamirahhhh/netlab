@@ -1,0 +1,121 @@
+module wic2005-intent {
+  yang-version 1.1;
+  namespace "urn:wic2005:intent";
+  prefix wi;
+
+  import ietf-inet-types {
+    prefix inet;
+  }
+
+  description
+    "Network intent model for WIC2005.";
+
+  revision 2026-12-26 {
+    description 
+      "Added optional ACL logging flag.";
+  }
+
+  revision 2026-12-25 {
+    description
+      "Initial revision.";
+  }
+
+  container intent {
+
+    must "count(acl[action = 'permit']) >= 1" {
+      error-message
+        "At least one permit ACL entry is required.";
+    }
+
+    must "count(acl[action = 'deny']) >= 1" {
+      error-message
+        "At least one deny ACL entry is required.";
+    }
+
+    must "count(acl[port]) >= 1" {
+      error-message
+        "At least one ACL entry must have a port.";
+    }
+
+    leaf student_id_last4 {
+      type string {
+        pattern '[0-9]{4}';
+      }
+      mandatory true;
+    }
+
+    list vlans {
+      key "id";
+      min-elements 6;
+
+      leaf id {
+        type uint16 {
+          range "2..4094";
+        }
+      }
+
+      leaf name {
+        type string {
+          length "1..32";
+          pattern '[a-zA-Z0-9_-]+';
+        }
+        mandatory true;
+      }
+    }
+
+    list acl {
+      key "description";
+      min-elements 4;
+
+      leaf description {
+        type string;
+      }
+
+      leaf action {
+        type enumeration {
+          enum permit;
+          enum deny;
+        }
+        mandatory true;
+      }
+
+      leaf src {
+        type inet:ipv4-prefix {
+          pattern '10\.80\..*/(1[6-9]|2[0-9]|3[0-2])';
+        }
+        mandatory true;
+      }
+
+      leaf dst {
+        type inet:ipv4-prefix {
+          pattern '10\.80\..*/(1[6-9]|2[0-9]|3[0-2])';
+        }
+        mandatory true;
+      }
+
+      leaf protocol {
+        type enumeration {
+          enum tcp;
+          enum udp;
+          enum icmp;
+          enum any;
+        }
+        mandatory true;
+      }
+
+      leaf port {
+        when "../protocol = 'tcp' or ../protocol = 'udp'";
+        type inet:port-number {
+          range "1..65535";
+        }
+      }
+
+      leaf log {
+        type boolean;
+        default "false";
+        description "Enable logging for this ACL entry.";
+      }
+    }
+
+  }
+}
